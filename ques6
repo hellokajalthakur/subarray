@@ -1,0 +1,6 @@
+def total_subarrays(N):
+
+    total = N * (N + 1) // 2   
+    return total
+N = int(input("Enter size of array: "))
+print("Total number of subarrays:", total_subarrays(N))

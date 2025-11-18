@@ -1,0 +1,4 @@
+N = int(input().strip())
+arr = list(map(int, input().strip().split()))
+L, R = map(int, input().strip().split())
+print(sum(arr[L-1:R]))
